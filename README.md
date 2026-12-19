@@ -21,3 +21,17 @@ npm run build    # type-checks with vue-tsc, then builds into ./dist
 - One build serves every page. A server page sets `window.APP_PAGE` before the app starts; in this demo use `?page=balance-sheet` or `?page=income-statement`.
 - `src/ReportTable.vue` is the shared collapsible table (Collapse all / Expand all) used by both statements.
 - All names, numbers and locations are fictional.
+
+## Project structure
+
+```
+src/
+  App.vue              average cost review page
+  BalanceSheet.vue     allocated balance sheet page
+  IncomeStatement.vue  allocated income statement page
+  ReportTable.vue      shared collapsible report table
+  api/                 request helpers (real calls and demo data)
+  composables/         lazy filter lists, recalculate polling
+  lib/                 formatting and sorting helpers
+  mock/                demo data used by `npm run dev`
+```
